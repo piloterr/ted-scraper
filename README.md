@@ -196,7 +196,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `place` | string |  |
 | `title` | string |  |
 | `awards` | any[] |  |
-| `currency` | object |  |
+| `currency` | null |  |
 | `deadline` | string |  |
 | `documents` | string[] |  |
 | `languages` | string[] |  |
@@ -207,8 +207,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `notice_type` | string |  |
 | `buyer_country` | string |  |
 | `dispatch_date` | string |  |
-| `value_display` | object |  |
-| `estimated_value` | object |  |
+| `value_display` | null |  |
+| `estimated_value` | null |  |
 | `publication_date` | string |  |
 | `publication_number` | string |  |
 
@@ -350,17 +350,17 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].url` | string |  |
 | `results[].place` | string |  |
 | `results[].title` | string |  |
-| `results[].currency` | object |  |
+| `results[].currency` | null |  |
 | `results[].deadline` | string |  |
 | `results[].buyer_name` | string |  |
 | `results[].notice_type` | string |  |
 | `results[].buyer_country` | string |  |
-| `results[].value_display` | object |  |
-| `results[].estimated_value` | object |  |
+| `results[].value_display` | null |  |
+| `results[].estimated_value` | null |  |
 | `results[].publication_date` | string |  |
 | `results[].publication_number` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
