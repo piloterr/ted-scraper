@@ -8,15 +8,15 @@
 
 The **Piloterr TED (EU tenders) Scraper API** lets you extract public data from TED (EU tenders) as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **TED Notice API** — TED notice profile: buyer, lots, deadline, value and documents (1 credit).
+- **TED Notice API** — TED notice profile: buyer, lots, deadline, value and documents (100 credits).
 - **TED Search API** — Search TED procurement notices by keyword or filters.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [TED Notice API](#ted-notice-api) | `/v2/ted/notice` | 1 | TED notice profile |
-| [TED Search API](#ted-search-api) | `/v2/ted/search` | 1 | Search TED procurement notices by keyword or filters. Returns notice cards and pagination (1 credit). |
+| [TED Notice API](#ted-notice-api) | `/v2/ted/notice` | 100 | TED notice profile |
+| [TED Search API](#ted-search-api) | `/v2/ted/search` | 100 | Search TED procurement notices by keyword or filters. Returns notice cards and pagination (100 credits). |
 
 ## Table of contents
 
@@ -47,9 +47,9 @@ pip install requests        # Python
 
 ## TED Notice API
 
-TED notice profile: buyer, lots, deadline, value and documents (1 credit).
+TED notice profile: buyer, lots, deadline, value and documents (100 credits).
 
-`GET | POST https://api.piloterr.com/v2/ted/notice` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ted/notice` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -214,9 +214,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## TED Search API
 
-Search TED procurement notices by keyword or filters. Returns notice cards and pagination (1 credit).
+Search TED procurement notices by keyword or filters. Returns notice cards and pagination (100 credits).
 
-`GET | POST https://api.piloterr.com/v2/ted/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ted/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -408,7 +408,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/ted/notice` **1**, `/v2/ted/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/ted/notice` **100**, `/v2/ted/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the TED (EU tenders) API return?
 
