@@ -8,15 +8,15 @@
 
 The **Piloterr TED (EU tenders) Scraper API** lets you extract public data from TED (EU tenders) as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **TED Notice API** — TED notice profile: buyer, lots, deadline, value and documents (100 credits).
-- **TED Search API** — Search TED procurement notices by keyword or filters.
+- **TED Notice API** — TED notice API: one procurement notice by publication number or URL, with buyer, deadline, value, description, procedure, lots, awards and documents.
+- **TED Search API** — Search TED (Tenders Electronic Daily) procurement notices by keyword, publication number or search URL, with filters.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [TED Notice API](#ted-notice-api) | `/v2/ted/notice` | 100 | TED notice profile |
-| [TED Search API](#ted-search-api) | `/v2/ted/search` | 100 | Search TED procurement notices by keyword or filters. Returns notice cards and pagination (100 credits). |
+| [TED Notice API](#ted-notice-api) | `/v2/ted/notice` | 100 | TED notice API |
+| [TED Search API](#ted-search-api) | `/v2/ted/search` | 100 | Search TED (Tenders Electronic Daily) procurement notices by keyword, publication number or search URL, with filters. Active notices by default. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## TED Notice API
 
-TED notice profile: buyer, lots, deadline, value and documents (100 credits).
+TED notice API: one procurement notice by publication number or URL, with buyer, deadline, value, description, procedure, lots, awards and documents.
 
 `GET | POST https://api.piloterr.com/v2/ted/notice` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -214,7 +214,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## TED Search API
 
-Search TED procurement notices by keyword or filters. Returns notice cards and pagination (100 credits).
+Search TED (Tenders Electronic Daily) procurement notices by keyword, publication number or search URL, with filters. Active notices by default.
 
 `GET | POST https://api.piloterr.com/v2/ted/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -395,6 +395,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — TED (EU tenders) plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
