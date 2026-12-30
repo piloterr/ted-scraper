@@ -14,7 +14,7 @@ public class NoticeExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("30-2026");
+        String query = "query=" + enc("903429-2026");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/ted/notice?" + query))

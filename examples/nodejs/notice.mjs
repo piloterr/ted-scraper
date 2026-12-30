@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node notice.mjs
 
 const params = new URLSearchParams({
-  "query": "30-2026",
+  "query": "903429-2026",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/ted/notice?${params}`, {
